@@ -1091,4 +1091,14 @@
     <string name="settings_wifi_direct_unavailable">사용할 수 없음</string>
     <string name="settings_wifi_direct_unsupported_help">연결 설정에서 차량 내장 핫스팟 또는 기존 Wi-Fi / 동일 LAN을 선택한 뒤 다시 시도하세요.</string>
     <string name="wired_teardown_pending">USB 정리가 아직 진행 중입니다. iPhone을 분리하고 기다린 후 ‘%1$s’ 버튼을 누르세요.</string>
+    <string name="settings_geely_hab_hud">링크앤코 03 헤드업 디스플레이 (실험 기능)</string>
+    <string name="settings_geely_hab_description">앞유리에 CarPlay 길 안내와 곡 정보를 표시합니다. 차량 경고가 가려질 수 있으니 주차 중에 테스트하세요.</string>
+    <string name="settings_geely_hab_unknown">이 펌웨어의 HUD 채널을 알 수 없습니다. 진단을 확인하세요.</string>
+    <string name="settings_geely_hab_access">HUD 장치에 접근할 수 없습니다. 진단을 확인하세요.</string>
+    <string name="settings_hud_preview">HUD 미리보기</string>
+    <string name="hud_preview_demo">HUD 미리보기 · 데모</string>
+    <string name="hud_preview_live">HUD 미리보기 · 실시간 CarPlay</string>
+    <string name="hud_preview_empty">CarPlay · 경로 안내 또는 음악 대기 중</string>
+    <string name="hud_preview_road">호숫길</string>
+    <string name="hud_preview_song">야간 드라이브</string>
 </resources>

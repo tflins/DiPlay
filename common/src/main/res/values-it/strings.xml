@@ -1085,4 +1085,14 @@
     <string name="settings_wifi_direct_unavailable">Non disponibile</string>
     <string name="settings_wifi_direct_unsupported_help">In Configurazione connessione scegli Hotspot integrato dell’auto o Wi-Fi esistente / Stessa LAN, poi riprova.</string>
     <string name="wired_teardown_pending">La pulizia USB è ancora in corso. Scollega l’iPhone, attendi e tocca «%1$s».</string>
+    <string name="settings_geely_hab_hud">HUD sul parabrezza Lynk &amp; Co 03 (sperimentale)</string>
+    <string name="settings_geely_hab_description">Mostra svolte e musica di CarPlay sul parabrezza. Può coprire gli avvisi del veicolo. Prova a veicolo parcheggiato.</string>
+    <string name="settings_geely_hab_unknown">Canale HUD sconosciuto per questo firmware. Consulta la diagnostica.</string>
+    <string name="settings_geely_hab_access">Accesso al dispositivo HUD non riuscito. Consulta la diagnostica.</string>
+    <string name="settings_hud_preview">Anteprima HUD</string>
+    <string name="hud_preview_demo">Anteprima HUD · demo</string>
+    <string name="hud_preview_live">Anteprima HUD · CarPlay in tempo reale</string>
+    <string name="hud_preview_empty">CarPlay · in attesa di indicazioni o musica</string>
+    <string name="hud_preview_road">Via del Lago</string>
+    <string name="hud_preview_song">Viaggio notturno</string>
 </resources>

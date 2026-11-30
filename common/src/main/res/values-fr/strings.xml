@@ -1092,4 +1092,14 @@
     <string name="settings_call_media_output">Appels via la sortie multimédia (expérimental)</string>
     <string name="settings_call_media_output_description">Pour un autoradio où la musique s’entend mais où les appels CarPlay sont muets : diffuse les appels comme la musique, sans le mode appel d’Android, et les enregistre avec le micro simple. La réduction d’écho et de bruit propre à Android pour les appels ne fonctionne pas : activez donc l’annulation d’écho des appels si votre interlocuteur entend un écho. L’appel suit le volume multimédia. Sans effet tant que « Audio téléphone de la voiture pour les appels CarPlay » est activé. Laissez désactivé si les appels ont déjà du son. S’applique dès le prochain appel.</string>
     <string name="wired_teardown_pending">Le nettoyage USB est toujours en cours. Débranchez l’iPhone, attendez, puis touchez « %1$s ».</string>
+    <string name="settings_geely_hab_hud">Affichage tête haute Lynk &amp; Co 03 (expérimental)</string>
+    <string name="settings_geely_hab_description">Affiche les indications CarPlay et la musique sur le pare-brise. Les alertes du véhicule peuvent être masquées. Tester à l’arrêt.</string>
+    <string name="settings_geely_hab_unknown">Le canal HUD de ce micrologiciel est inconnu. Consultez le diagnostic.</string>
+    <string name="settings_geely_hab_access">Accès au HUD impossible. Consultez le diagnostic.</string>
+    <string name="settings_hud_preview">Aperçu du HUD</string>
+    <string name="hud_preview_demo">Aperçu du HUD · démo</string>
+    <string name="hud_preview_live">Aperçu du HUD · CarPlay en direct</string>
+    <string name="hud_preview_empty">CarPlay · en attente de guidage ou de musique</string>
+    <string name="hud_preview_road">Rue du Lac</string>
+    <string name="hud_preview_song">Virée nocturne</string>
 </resources>

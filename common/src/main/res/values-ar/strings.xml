@@ -1044,4 +1044,14 @@
     <string name="settings_wifi_direct_unavailable">غير متاح</string>
     <string name="settings_wifi_direct_unsupported_help">اختر «نقطة اتصال السيارة المدمجة» أو «شبكة Wi-Fi موجودة / نفس الشبكة المحلية» في «إعداد الاتصال»، ثم أعد المحاولة.</string>
     <string name="wired_teardown_pending">لا يزال تنظيف USB جارياً. افصل iPhone وانتظر، ثم اضغط على «%1$s».</string>
+    <string name="settings_geely_hab_hud">شاشة العرض الأمامية للينك آند كو 03 (تجريبي)</string>
+    <string name="settings_geely_hab_description">تظهر إرشادات CarPlay والموسيقى على الزجاج الأمامي وقد تحجب تحذيرات السيارة. اختبرها أثناء الوقوف.</string>
+    <string name="settings_geely_hab_unknown">قناة العرض غير معروفة لهذا الإصدار. راجع التشخيص.</string>
+    <string name="settings_geely_hab_access">تعذّر الوصول إلى جهاز العرض. راجع التشخيص.</string>
+    <string name="settings_hud_preview">معاينة HUD</string>
+    <string name="hud_preview_demo">معاينة HUD · مثال</string>
+    <string name="hud_preview_live">معاينة HUD · بث CarPlay</string>
+    <string name="hud_preview_empty">CarPlay · بانتظار إرشادات أو موسيقى</string>
+    <string name="hud_preview_road">طريق البحيرة</string>
+    <string name="hud_preview_song">رحلة ليلية</string>
 </resources>

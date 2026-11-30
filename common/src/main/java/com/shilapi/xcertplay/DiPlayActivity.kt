@@ -390,6 +390,7 @@ class DiPlayActivity : ComponentActivity(), AppAppearanceOwner {
         refreshAppearance()
         rememberLaunchAppearance()
         languagePreferenceAtCreate = AppLocale.preference(this)
+        GeelyHabHud.recover(applicationContext)
         com.shilapi.xcertplay.hud.BydNavigationOutputs.onAppOpened(applicationContext)
         // A previous run may have been killed while it held the cluster projection; hand it back
         // before showing anything, so the cluster is not left on DiPlay's last frame.
@@ -1974,6 +1975,22 @@ class DiPlayActivity : ComponentActivity(), AppAppearanceOwner {
         }
         filteredSection(content, SettingsSection.EXPERIMENTAL_DISPLAY,
             getString(R.string.settings_experimental_display), R.drawable.ic_dp_display) { card ->
+            card.addView(button(getString(R.string.settings_hud_preview), false) {
+                HudPreviewView.show(this)
+            }, settingsButtonLayout())
+            if (GeelyClusterDisplay.supported()) {
+                toggle(card, getString(R.string.settings_geely_hab_hud),
+                    getString(R.string.settings_geely_hab_description), GeelyHabHud.enabled(this)) { enabled ->
+                    GeelyHabHud.setEnabled(this, enabled) { reason ->
+                        runOnUiThread {
+                            if (!isFinishing && !isDestroyed) {
+                                android.widget.Toast.makeText(this, reason, android.widget.Toast.LENGTH_LONG).show()
+                                render()
+                            }
+                        }
+                    }
+                }
+            }
             toggle(card, getString(R.string.settings_harman_fullscreen_experimental),
                 getString(R.string.settings_harman_fullscreen_experimental_description),
                 AirPlayPersistence.loadHarmanFullscreen(this)) { enabled ->
@@ -6295,6 +6312,7 @@ class DiPlayActivity : ComponentActivity(), AppAppearanceOwner {
         appendLine()
         appendLine(BluetoothDiagnosticSnapshot.report(appContext))
         appendLine()
+        if (GeelyClusterDisplay.supported()) appendLine(GeelyHabHud.report(appContext))
         appendLine("--- Current cluster display diagnostics (even when disabled) ---")
         appendLine(ClusterMapPresentation.diagnosticReport(appContext))
         appendLine()

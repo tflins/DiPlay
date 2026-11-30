@@ -1098,4 +1098,14 @@
     <string name="settings_wifi_direct_unavailable">Not available</string>
     <string name="settings_wifi_direct_unsupported_help">Choose Built-in car hotspot or Existing Wi-Fi / Same LAN in Connection setup, then retry.</string>
     <string name="wired_teardown_pending">USB cleanup is still running. Unplug the iPhone, wait, then tap %1$s.</string>
+    <string name="settings_geely_hab_hud">Lynk &amp; Co 03 windshield HUD (experimental)</string>
+    <string name="settings_geely_hab_description">Show CarPlay turns and music on the windshield. Factory warnings may be covered. Test while parked.</string>
+    <string name="settings_geely_hab_unknown">HUD channel unknown for this firmware. See Diagnostics.</string>
+    <string name="settings_geely_hab_access">HUD device access failed. See Diagnostics.</string>
+    <string name="settings_hud_preview">HUD preview</string>
+    <string name="hud_preview_demo">HUD preview · demo</string>
+    <string name="hud_preview_live">HUD preview · CarPlay</string>
+    <string name="hud_preview_empty">CarPlay · waiting for guidance or music</string>
+    <string name="hud_preview_road">Lake Road</string>
+    <string name="hud_preview_song">Night Drive</string>
 </resources>

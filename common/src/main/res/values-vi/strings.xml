@@ -1098,4 +1098,14 @@
     <string name="settings_wifi_direct_unavailable">Không khả dụng</string>
     <string name="settings_wifi_direct_unsupported_help">Trong «Thiết lập kết nối», chọn «Điểm phát sóng tích hợp của xe» hoặc «Wi-Fi có sẵn / Cùng mạng LAN», rồi thử lại.</string>
     <string name="wired_teardown_pending">Vẫn đang dọn dẹp kết nối USB. Hãy rút iPhone, chờ một lát rồi nhấn “%1$s”.</string>
+    <string name="settings_geely_hab_hud">HUD kính lái Lynk &amp; Co 03 (thử nghiệm)</string>
+    <string name="settings_geely_hab_description">Hiển thị chỉ dẫn rẽ và nhạc CarPlay trên kính lái. Có thể che cảnh báo của xe. Hãy thử khi đỗ xe.</string>
+    <string name="settings_geely_hab_unknown">Chưa rõ kênh HUD cho phiên bản này. Xem mục chẩn đoán.</string>
+    <string name="settings_geely_hab_access">Không truy cập được thiết bị HUD. Xem mục chẩn đoán.</string>
+    <string name="settings_hud_preview">Xem trước HUD</string>
+    <string name="hud_preview_demo">Xem trước HUD · mô phỏng</string>
+    <string name="hud_preview_live">Xem trước HUD · CarPlay trực tiếp</string>
+    <string name="hud_preview_empty">CarPlay · đang chờ chỉ đường hoặc nhạc</string>
+    <string name="hud_preview_road">Đường Ven Hồ</string>
+    <string name="hud_preview_song">Chuyến đi đêm</string>
 </resources>

@@ -995,4 +995,14 @@
     <string name="settings_wifi_direct_unavailable">No disponible</string>
     <string name="settings_wifi_direct_unsupported_help">En «Configuración de conexión», elige «Punto de acceso integrado del coche» o «Wi-Fi existente / Misma LAN» y reintenta.</string>
     <string name="wired_teardown_pending">La limpieza USB sigue en curso. Desconecta el iPhone, espera y pulsa «%1$s».</string>
+    <string name="settings_geely_hab_hud">HUD del Lynk &amp; Co 03 (experimental)</string>
+    <string name="settings_geely_hab_description">Muestra giros y música de CarPlay en el parabrisas. Puede ocultar avisos del vehículo. Pruébalo con el coche estacionado.</string>
+    <string name="settings_geely_hab_unknown">Se desconoce el canal HUD de este firmware. Consulta el diagnóstico.</string>
+    <string name="settings_geely_hab_access">No se pudo acceder al HUD. Consulta el diagnóstico.</string>
+    <string name="settings_hud_preview">Vista previa del HUD</string>
+    <string name="hud_preview_demo">HUD · demostración</string>
+    <string name="hud_preview_live">HUD · CarPlay en directo</string>
+    <string name="hud_preview_empty">CarPlay · esperando indicaciones o música</string>
+    <string name="hud_preview_road">Calle del Lago</string>
+    <string name="hud_preview_song">Viaje nocturno</string>
 </resources>

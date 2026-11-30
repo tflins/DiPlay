@@ -1,3 +1,6 @@
 <resources>
     <bool name="config_advanced_audio_channel_mapping">false</bool>
+    <!-- Set both values only for a verified HUD endpoint on this exact firmware build. -->
+    <string-array name="geely_hab_fingerprints" translatable="false" />
+    <integer name="geely_hab_endpoint">0</integer>
 </resources>

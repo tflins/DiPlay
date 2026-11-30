@@ -5488,6 +5488,7 @@ open class CarPlayHostActivity : ComponentActivity() {
                         installIphoneCornerMask(session, pending.second.first, pending.second.second)
                     } else clearIphoneCornerMask()
                     CarPlayBackgroundSession.active = true
+                    GeelyHabHud.session(applicationContext, true)
                     LastConnectionProblem.clear(this@CarPlayHostActivity)
                     showConnectionHelp(null)
                     callPopupSessionReady = true
@@ -5538,6 +5539,7 @@ open class CarPlayHostActivity : ComponentActivity() {
                     clusterSurface?.let { sink?.clearSurface(SCREEN_TYPE_ALT, it) }
                     clearIphoneCornerMask()
                     CarPlayBackgroundSession.active = false
+                    GeelyHabHud.session(applicationContext, false)
                     callPopupSessionReady = false
                     updateCallPopupGuard()
                     if (menuOpen) {
@@ -6330,6 +6332,7 @@ open class CarPlayHostActivity : ComponentActivity() {
         val oldController = controller
         val oldSink = sink
         if (oldController?.isWiredTransport == true) WiredTeardownGuard.hold(oldController)
+        if (CarPlayBackgroundSession.isOwner(this)) GeelyHabHud.session(applicationContext, false)
         CarPlayMediaKeys.detach(oldController)
         CarPlayBackgroundSession.clear(oldController, keepOwner = true)
         controller = null
@@ -6572,6 +6575,7 @@ open class CarPlayHostActivity : ComponentActivity() {
         val oldController = controller
         val oldSink = sink
         if (oldController?.isWiredTransport == true) WiredTeardownGuard.hold(oldController)
+        if (CarPlayBackgroundSession.isOwner(this)) GeelyHabHud.session(applicationContext, false)
         CarPlayMediaKeys.detach(oldController)
         CarPlayBackgroundSession.clear(oldController)
         controller = null

@@ -1055,4 +1055,14 @@
     <string name="settings_wifi_direct_unavailable">不可用</string>
     <string name="settings_wifi_direct_unsupported_help">请在“连接设置”中选择“车载热点”或“现有 Wi-Fi / 同一局域网”，然后重试。</string>
     <string name="wired_teardown_pending">USB 清理仍在进行中。请断开 iPhone，稍候，然后点按“%1$s”。</string>
+    <string name="settings_geely_hab_hud">领克 03 前挡 HUD（实验性）</string>
+    <string name="settings_geely_hab_description">在前挡显示 CarPlay 转向提示和曲名。可能遮挡原车提示，请驻车测试。</string>
+    <string name="settings_geely_hab_unknown">当前固件的 HUD 通道未知，请查看诊断报告。</string>
+    <string name="settings_geely_hab_access">无法访问 HUD 设备，请查看诊断报告。</string>
+    <string name="settings_hud_preview">HUD 预览</string>
+    <string name="hud_preview_demo">HUD 预览 · 模拟数据</string>
+    <string name="hud_preview_live">HUD 预览 · 实时 CarPlay</string>
+    <string name="hud_preview_empty">CarPlay · 等待导航或音乐</string>
+    <string name="hud_preview_road">湖滨路</string>
+    <string name="hud_preview_song">夜航</string>
 </resources>

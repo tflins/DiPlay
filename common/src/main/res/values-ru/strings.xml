@@ -995,4 +995,14 @@
     <string name="settings_wifi_direct_unavailable">Недоступно</string>
     <string name="settings_wifi_direct_unsupported_help">В разделе «Настройка подключения» выберите «Встроенная точка доступа автомобиля» или «Существующая Wi-Fi / Одна LAN» и повторите попытку.</string>
     <string name="wired_teardown_pending">Завершение работы USB ещё выполняется. Отключите iPhone, подождите и нажмите «%1$s».</string>
+    <string name="settings_geely_hab_hud">Проекция на стекло Lynk &amp; Co 03 (экспериментально)</string>
+    <string name="settings_geely_hab_description">Показывает манёвры и музыку CarPlay на стекле. Может перекрывать предупреждения автомобиля. Проверяйте на стоянке.</string>
+    <string name="settings_geely_hab_unknown">Канал HUD для этой прошивки неизвестен. См. диагностику.</string>
+    <string name="settings_geely_hab_access">Нет доступа к устройству HUD. См. диагностику.</string>
+    <string name="settings_hud_preview">Предпросмотр HUD</string>
+    <string name="hud_preview_demo">Предпросмотр HUD · пример</string>
+    <string name="hud_preview_live">Предпросмотр HUD · CarPlay в реальном времени</string>
+    <string name="hud_preview_empty">CarPlay · ожидание навигации или музыки</string>
+    <string name="hud_preview_road">Озёрная улица</string>
+    <string name="hud_preview_song">Ночная поездка</string>
 </resources>
